@@ -6,25 +6,25 @@ import 'nextra-theme-docs/style.css'
 import './globals.css'
 
 export const metadata = {
-  metadataBase: new URL('https://invoice.avada.io'),
+  metadataBase: new URL('https://aov-bundle.avada.io'),
   title: {
-    template: '%s - Avada PDF Invoice Help Center',
-    default: 'Avada PDF Invoice Help Center'
+    template: '%s - AOV Bundle Help Center',
+    default: 'AOV Bundle Help Center'
   },
   description:
-    'Get help with Avada PDF Invoice for Shopify. Browse guides on settings, templates, orders, email automation, and more.',
+    'Get help with AOV Bundle for Shopify. Browse guides on bundles, volume discounts, free gifts, widget design, analytics, and more.',
   openGraph: {
-    title: 'Avada PDF Invoice Help Center',
+    title: 'AOV Bundle Help Center',
     description:
-      'Get help with Avada PDF Invoice for Shopify. Browse guides on settings, templates, orders, email automation, and more.',
-    url: 'https://invoice.avada.io',
-    siteName: 'Avada PDF Invoice Help Center',
+      'Get help with AOV Bundle for Shopify. Browse guides on bundles, volume discounts, free gifts, widget design, analytics, and more.',
+    url: 'https://aov-bundle.avada.io',
+    siteName: 'AOV Bundle Help Center',
     images: [
       {
         url: '/images/og-image.jpg',
         width: 1200,
         height: 630,
-        alt: 'Avada PDF Invoice Help Center'
+        alt: 'AOV Bundle Help Center'
       }
     ],
     locale: 'en_US',
@@ -32,9 +32,9 @@ export const metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Avada PDF Invoice Help Center',
+    title: 'AOV Bundle Help Center',
     description:
-      'Get help with Avada PDF Invoice for Shopify. Browse guides on settings, templates, orders, email automation, and more.',
+      'Get help with AOV Bundle for Shopify. Browse guides on bundles, volume discounts, free gifts, widget design, analytics, and more.',
     images: ['/images/og-image.jpg']
   }
 }
@@ -43,15 +43,12 @@ export default async function RootLayout({ children }) {
   const navbar = (
     <Navbar
       logo={
-        <img
-          src="/images/pdf-invoice-logo.avif"
-          alt="Avada PDF Invoice"
-          height={40}
-          style={{ height: 40, width: 'auto' }}
-        />
+        <span style={{ fontWeight: 700, fontSize: 18 }}>
+          AOV Bundle
+        </span>
       }
       logoLink="/"
-      projectLink="https://apps.shopify.com/avada-pdf-invoice"
+      projectLink="https://apps.shopify.com/avada-bundle"
       projectIcon={
         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
           <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
@@ -60,7 +57,7 @@ export default async function RootLayout({ children }) {
       }
     >
       <a
-        href="https://invoice.avada.io"
+        href="https://avada.io"
         target="_blank"
         rel="noopener noreferrer"
         style={{ padding: '0 8px', color: 'currentColor', textDecoration: 'none', fontSize: 14 }}
@@ -84,12 +81,12 @@ export default async function RootLayout({ children }) {
       <body>
         <Layout
           banner={
-            <Banner storageKey="new-templates-2026" dismissible>
+            <Banner storageKey="aov-bundle-welcome" dismissible>
               <a
-                href="/docs/templates"
+                href="/docs/getting-started"
                 style={{ color: 'inherit', textDecoration: 'none' }}
               >
-                New! Check out our latest template designs →
+                New to AOV Bundle? Check out our Getting Started guide →
               </a>
             </Banner>
           }
@@ -107,26 +104,26 @@ export default async function RootLayout({ children }) {
                   color: '#5d6167'
                 }}>
                   <p style={{ margin: 0 }}>
-                    &copy; 2026 Avada PDF Invoice. All rights reserved.
+                    &copy; 2026 AOV Bundle by Avada. All rights reserved.
                   </p>
                   <nav style={{
                     display: 'flex',
                     flexWrap: 'wrap',
                     gap: '1.5rem'
                   }}>
-                    <a href="https://invoice.avada.io" target="_blank" rel="noopener noreferrer"
+                    <a href="https://avada.io" target="_blank" rel="noopener noreferrer"
                       style={{ color: 'inherit', textDecoration: 'none' }}>
                       Website
                     </a>
-                    <a href="https://invoice.avada.io/privacy-policy" target="_blank" rel="noopener noreferrer"
+                    <a href="https://avada.io/privacy-policy" target="_blank" rel="noopener noreferrer"
                       style={{ color: 'inherit', textDecoration: 'none' }}>
                       Privacy Policy
                     </a>
-                    <a href="https://invoice.avada.io/terms-of-service" target="_blank" rel="noopener noreferrer"
+                    <a href="https://avada.io/terms-of-service" target="_blank" rel="noopener noreferrer"
                       style={{ color: 'inherit', textDecoration: 'none' }}>
                       Terms of Service
                     </a>
-                    <a href="https://invoice.avada.io/contact" target="_blank" rel="noopener noreferrer"
+                    <a href="mailto:support@avada.io"
                       style={{ color: 'inherit', textDecoration: 'none' }}>
                       Contact Support
                     </a>

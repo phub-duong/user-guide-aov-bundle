@@ -1,0 +1,61 @@
+---
+title: "How to Configure Custom CSS Selectors"
+description: "Learn how to set custom CSS selectors for precise widget placement on your Shopify storefront."
+---
+
+# How to Configure Custom CSS Selectors
+
+If the default widget placement does not work with your theme, you can specify custom CSS selectors to control exactly where the AOV Bundle widgets appear on your product pages.
+
+## Prerequisites
+
+- Basic understanding of CSS selectors
+- Access to the Dev Zone
+
+## Steps
+
+### Step 1: Open the Dev Zone
+
+Navigate to **Dev zone** and enter your password.
+
+{/* screenshot: Dev zone page | page: /dev_zone | annotate: no */}
+![Dev zone](/images/custom-selectors/step-1.png)
+
+### Step 2: Find the Custom Selectors section
+
+Scroll to the **Custom Selectors** section in the Dev Zone.
+
+{/* screenshot: Custom selectors section | page: /dev_zone | annotate: no */}
+![Custom selectors](/images/custom-selectors/step-2.png)
+
+### Step 3: Enter a CSS selector
+
+Enter the CSS selector for the DOM element where you want the widget to appear. For example, `.product-form` or `#product-price`.
+
+{/* screenshot: CSS selector input field | page: /dev_zone | element: .Polaris-TextField | annotate: yes */}
+![Enter selector](/images/custom-selectors/step-3.png)
+
+### Step 4: Test the selector
+
+Visit your storefront to verify the widget appears in the correct position. Use your browser's Developer Tools (F12) to inspect elements and find the right selector.
+
+{/* screenshot: Widget displayed at custom selector position on storefront | annotate: no */}
+![Test on storefront](/images/custom-selectors/step-4.png)
+
+### Step 5: Save your changes
+
+Click **Save** in the Dev Zone.
+
+{/* screenshot: Save button | page: /dev_zone | element: button:has-text('Save') | annotate: yes */}
+![Save](/images/custom-selectors/step-5.png)
+
+## Tips
+
+- Use specific selectors like `#product-form .product-price` instead of generic ones
+- If the widget does not appear, check that the selector matches an element on your product page
+- Contact support with your theme name if you need help finding the right selector
+
+## Related Articles
+
+- [Developer Zone Settings](/docs/settings/dev-zone-settings)
+- [Auto-Fit Theme Colors](/docs/widget-design/auto-fit-theme)

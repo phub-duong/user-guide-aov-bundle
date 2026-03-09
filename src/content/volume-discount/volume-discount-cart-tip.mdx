@@ -1,0 +1,55 @@
+---
+title: "How to Set Up Cart Tips"
+description: "Learn how to configure cart tip messages that encourage customers to add more items to reach the next discount tier."
+---
+
+# How to Set Up Cart Tips
+
+Cart tips display a message on the cart page showing customers how close they are to unlocking the next volume discount tier. This nudges them to add more items to their cart.
+
+## Prerequisites
+
+- You have created a Volume Discount offer with at least 2 tiers
+
+## Steps
+
+### Step 1: Open the Cart Tip section
+
+In the Volume Discount edit page, scroll to the **Cart Tip** configuration section.
+
+{/* screenshot: Cart Tip section | page: /offers/create/volume_discount | annotate: no */}
+![Cart tip section](/images/volume-discount-cart-tip/step-1.png)
+
+### Step 2: Enable cart tips
+
+Toggle the **Enable Cart Tip** switch to turn on cart tip messages.
+
+{/* screenshot: Enable cart tip toggle | page: /offers/create/volume_discount | element: [role='switch'] | annotate: yes */}
+![Enable toggle](/images/volume-discount-cart-tip/step-2.png)
+
+### Step 3: Customize the tip message
+
+Edit the message template. You can use dynamic variables like `{quantity}` for the number of items needed and `{discount}` for the next tier's discount percentage.
+
+Example: "Add &#123;quantity&#125; more to get &#123;discount&#125;% off!"
+
+{/* screenshot: Cart tip message editor | page: /offers/create/volume_discount | element: .Polaris-TextField | annotate: yes */}
+![Customize message](/images/volume-discount-cart-tip/step-3.png)
+
+### Step 4: Save your changes
+
+Click **Save** to activate cart tips on your storefront.
+
+{/* screenshot: Save button | page: /offers/create/volume_discount | element: button:has-text('Save') | annotate: yes */}
+![Save](/images/volume-discount-cart-tip/step-4.png)
+
+## Tips
+
+- Keep the message short and action-oriented
+- Use urgency words like "Only 1 more!" to motivate customers
+- Cart tips work best with 3+ tiers to show progressive savings
+
+## Related Articles
+
+- [Create a Volume Discount](/docs/volume-discount/create-volume-discount)
+- [Add Countdown Timer](/docs/volume-discount/volume-discount-countdown)

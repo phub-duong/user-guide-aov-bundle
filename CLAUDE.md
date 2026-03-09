@@ -1,6 +1,6 @@
-# PDF Help Docs — Claude Code Instructions
+# AOV Bundle Help Docs — Claude Code Instructions
 
-This is a Nextra-based help center for the PDF Invoice Shopify app. Claude Code can generate help articles, capture annotated screenshots, and manage documentation.
+This is a Nextra-based help center for the AOV Bundle Shopify app. Claude Code can generate help articles, capture annotated screenshots, and manage documentation.
 
 ## Quick Start
 
@@ -23,7 +23,7 @@ cd .tools && npm install && cd ..
 node .tools/capture.js launch
 ```
 
-Then log into the Shopify app in the browser window. The browser stays open — all screenshot commands connect via CDP on port 9222.
+Then log into the Shopify app (AOV Bundle) in the browser window. The browser stays open — all screenshot commands connect via CDP on port 9222.
 
 ## Screenshot Tools
 
@@ -64,7 +64,7 @@ MDX files use placeholder comments that `/fill-screenshots` processes:
 
 **Enriched format (from /helpdoc):**
 ```
-{/* screenshot: Save button | page: /orders | element: button:has-text('Save') | annotate: yes */}
+{/* screenshot: Save button | page: /offers | element: button:has-text('Save') | annotate: yes */}
 ![Save button](/images/article-slug/step-1.png)
 ```
 
@@ -72,8 +72,23 @@ MDX files use placeholder comments that `/fill-screenshots` processes:
 
 Config files in `.tools/config/`:
 
-- **routes.json** — Maps article slugs/categories to app routes
+- **routes.json** — Maps article slugs/categories to AOV Bundle app routes
 - **annotation-rules.json** — Decision matrix for annotate vs plain vs skip, CSS selector inference from step text, Polaris component patterns
+
+### AOV Bundle App Routes
+
+| Route | Feature |
+|-------|---------|
+| `/` | Dashboard |
+| `/offers` | Offer management |
+| `/offers/type` | Offer type selection |
+| `/offers/create/:type` | Create offer (volume_discount, fbt, mix_match_bundle, bundle_builder, product_fixed_bundle) |
+| `/offers/edit/:id` | Edit offer |
+| `/design` | Widget design selection |
+| `/design/:type` | Widget design editor (vlt, fbt, mmb, bb, cpl) |
+| `/free-gift` | Free gift campaigns |
+| `/analytics` | Analytics dashboard |
+| `/dev_zone` | Developer settings |
 
 ### How selector inference works
 
@@ -94,11 +109,18 @@ Articles live in `helpdesk/` as MDX files organized by category:
 
 ```
 helpdesk/
-  getting-started/
-  orders/
-  templates/
-  settings/
-  ...
+  getting-started/      # Dashboard overview, quick start
+  offers/               # Offer management
+  volume-discount/      # Volume discount guides
+  frequently-bought-together/  # FBT guides
+  mix-and-match-bundle/ # Mix & Match guides
+  bundle-builder/       # Bundle Builder guides
+  product-fixed-bundle/ # Fixed Bundle guides
+  widget-design/        # Widget customization
+  free-gift/            # Free gift campaigns
+  analytics/            # Analytics dashboard
+  settings/             # Dev zone & settings
+  troubleshooting/      # Common issues
 ```
 
 Images go in `public/images/{article-slug}/`.

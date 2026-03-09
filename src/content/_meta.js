@@ -1,14 +1,15 @@
 export default {
-  index: 'Welcome',
-  'getting-started': 'Getting Started',
-  settings: 'Settings',
-  templates: 'Templates',
-  orders: 'Orders',
-  'draft-orders': 'Draft Orders',
-  'email-automation': 'Email Automation',
-  'delivery-methods': 'Delivery Methods',
-  b2b: 'B2B Features',
-  subscription: 'Subscription',
-  'shopify-extensions': 'Shopify Extensions',
-  troubleshooting: 'Troubleshooting'
+  "index": "Welcome",
+  "getting-started": "Getting Started",
+  "offers": "Offers Overview",
+  "volume-discount": "Volume Discount",
+  "frequently-bought-together": "Frequently Bought Together",
+  "mix-and-match-bundle": "Mix & Match Bundle",
+  "bundle-builder": "Bundle Builder",
+  "product-fixed-bundle": "Product Fixed Bundle",
+  "widget-design": "Widget Design",
+  "free-gift": "Free Gift",
+  "analytics": "Analytics",
+  "settings": "Settings & Dev Zone",
+  "troubleshooting": "Troubleshooting"
 }

@@ -1,11 +1,11 @@
-# Helpdesk Article Standard Format
+# AOV Bundle Helpdesk Article Standard Format
 
 Every article MUST follow this MDX format exactly:
 
 ```mdx
 ---
-title: "How to [Action] in Better PDF Invoice"
-description: "Learn how to [action] [context] in the Better PDF Invoice app."
+title: "How to [Action] in AOV Bundle"
+description: "Learn how to [action] [context] in the AOV Bundle app."
 ---
 
 # How to [Action]
@@ -14,7 +14,7 @@ description: "Learn how to [action] [context] in the Better PDF Invoice app."
 
 ## Prerequisites
 
-- [What the user needs before starting, e.g., "You must have at least one order in your Shopify store"]
+- [What the user needs before starting]
 
 ## Steps
 
@@ -39,8 +39,8 @@ description: "Learn how to [action] [context] in the Better PDF Invoice app."
 
 ## Related Articles
 
-- [Link to related article 1](/helpdesk/section/article)
-- [Link to related article 2](/helpdesk/section/article)
+- [Link to related article 1](/docs/section/article)
+- [Link to related article 2](/docs/section/article)
 ```
 
 ## Rules:
@@ -64,5 +64,3 @@ description: "Learn how to [action] [context] in the Better PDF Invoice app."
 {/* screenshot: Description | page: /app-route | element: .css-selector | annotate: yes|no|auto */}
 ![Alt text](/images/article-slug/step-N.png)
 ```
-
-Both formats are processed by the ScreenCapture skill's FromPlaceholders workflow. The simple format relies on smart inference; the enriched format provides explicit instructions.

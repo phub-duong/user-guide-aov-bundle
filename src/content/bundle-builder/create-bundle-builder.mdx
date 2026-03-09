@@ -1,0 +1,83 @@
+---
+title: "How to Create a Bundle Builder"
+description: "Learn how to create a multi-step bundle builder page where customers select products from different categories."
+---
+
+# How to Create a Bundle Builder
+
+Bundle Builder creates a dedicated multi-step page where customers select products from different categories to build their own custom bundle with tiered discounts.
+
+## Prerequisites
+
+- AOV Bundle app is installed
+- You have products organized in collections or categories
+
+## Steps
+
+### Step 1: Create a new Bundle Builder offer
+
+Go to **Offers** → **Create offer** → select **Bundle Builder**.
+
+{/* screenshot: Bundle Builder option on offer type page | page: /offers/type | annotate: yes */}
+![Select Bundle Builder](/images/create-bundle-builder/step-1.png)
+
+### Step 2: Set the offer information
+
+Enter the **Campaign name**, set **Status** to Active, and optionally upload a **Banner image** for the bundle page header.
+
+{/* screenshot: Offer information with banner upload | page: /offers/create/bundle_builder | annotate: no */}
+![Offer info](/images/create-bundle-builder/step-2.png)
+
+### Step 3: Add bundle categories
+
+In the **Offer Content** section, add categories (steps) for the bundle. Each category represents a product group customers choose from (e.g., Step 1: Choose a top, Step 2: Choose a bottom, Step 3: Choose an accessory).
+
+{/* screenshot: Bundle categories/steps configuration | page: /offers/create/bundle_builder | annotate: no */}
+![Categories](/images/create-bundle-builder/step-3.png)
+
+### Step 4: Configure category rules
+
+For each category, set the selection rule: **Equal** (must select exact number), **At least** (minimum), or **Most** (maximum). Also select which products or collections belong to each category.
+
+{/* screenshot: Category rule configuration | page: /offers/create/bundle_builder | annotate: yes */}
+![Category rules](/images/create-bundle-builder/step-4.png)
+
+### Step 5: Set up discount tiers
+
+In the **Discount Settings** section, configure tiered discounts. The more items customers add, the bigger the discount. Click **Add tier** to create multiple levels.
+
+{/* screenshot: Discount tiers for bundle builder | page: /offers/create/bundle_builder | annotate: no */}
+![Discount tiers](/images/create-bundle-builder/step-5.png)
+
+### Step 6: Configure the summary block
+
+The **Summary Block** shows a running total of selected items and the applied discount. Customize the summary labels and layout.
+
+{/* screenshot: Summary block configuration | page: /offers/create/bundle_builder | annotate: no */}
+![Summary block](/images/create-bundle-builder/step-6.png)
+
+### Step 7: Set trigger conditions
+
+Choose which pages display the Bundle Builder link: **Product page**, **Collection page**, or **All pages**.
+
+{/* screenshot: Trigger conditions | page: /offers/create/bundle_builder | annotate: no */}
+![Trigger conditions](/images/create-bundle-builder/step-7.png)
+
+### Step 8: Save and activate
+
+Click **Save** to create your Bundle Builder.
+
+{/* screenshot: Save button | page: /offers/create/bundle_builder | element: button:has-text('Save') | annotate: yes */}
+![Save](/images/create-bundle-builder/step-8.png)
+
+## Tips
+
+- 3-4 categories is the sweet spot — not too many steps for customers
+- Use clear category names like "Choose Your Top", "Pick Your Color"
+- Bundle Builder works great for clothing, gift boxes, meal kits, and subscription boxes
+
+## Related Articles
+
+- [Set Up Discount Tiers](/docs/bundle-builder/bundle-builder-tiers)
+- [Configure Categories](/docs/bundle-builder/bundle-builder-categories)
+- [Customize Bundle Builder Widget](/docs/widget-design/design-bundle-builder-widget)

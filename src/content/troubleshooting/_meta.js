@@ -1,3 +1,3 @@
 export default {
-  "common-issues": "Common Issues"
+  "common-issues": "Common Issues & Solutions"
 }
