@@ -1,0 +1,1402 @@
+[
+  {
+    "file": "analytics/analytics-overview.mdx",
+    "description": "Analytics menu item in sidebar",
+    "page": "/",
+    "element": "nav a:has-text('Analytics')",
+    "annotate": "yes",
+    "imgPath": "/images/analytics-overview/step-1.png"
+  },
+  {
+    "file": "analytics/analytics-overview.mdx",
+    "description": "Revenue overview section",
+    "page": "/analytics",
+    "element": null,
+    "annotate": "no",
+    "imgPath": "/images/analytics-overview/step-2.png"
+  },
+  {
+    "file": "analytics/analytics-overview.mdx",
+    "description": "Orders metrics section",
+    "page": "/analytics",
+    "element": null,
+    "annotate": "no",
+    "imgPath": "/images/analytics-overview/step-3.png"
+  },
+  {
+    "file": "analytics/analytics-overview.mdx",
+    "description": "Add to Cart metric",
+    "page": "/analytics",
+    "element": null,
+    "annotate": "no",
+    "imgPath": "/images/analytics-overview/step-4.png"
+  },
+  {
+    "file": "analytics/analytics-overview.mdx",
+    "description": "AOV comparison chart",
+    "page": "/analytics",
+    "element": null,
+    "annotate": "no",
+    "imgPath": "/images/analytics-overview/step-5.png"
+  },
+  {
+    "file": "analytics/analytics-overview.mdx",
+    "description": "Top selling products section",
+    "page": "/analytics",
+    "element": null,
+    "annotate": "no",
+    "imgPath": "/images/analytics-overview/step-6.png"
+  },
+  {
+    "file": "analytics/analytics-overview.mdx",
+    "description": "Date range picker dropdown",
+    "page": "/analytics",
+    "element": ".Polaris-Select",
+    "annotate": "yes",
+    "imgPath": "/images/analytics-overview/step-7.png"
+  },
+  {
+    "file": "analytics/analytics-overview.mdx",
+    "description": "Refresh button",
+    "page": "/analytics",
+    "element": "button:has-text('Refresh')",
+    "annotate": "yes",
+    "imgPath": "/images/analytics-overview/step-8.png"
+  },
+  {
+    "file": "bundle-builder/bundle-builder-categories.mdx",
+    "description": "Offer Content section",
+    "page": "/offers/create/bundle_builder",
+    "element": null,
+    "annotate": "no",
+    "imgPath": "/images/bundle-builder-categories/step-1.png"
+  },
+  {
+    "file": "bundle-builder/bundle-builder-categories.mdx",
+    "description": "Add category button",
+    "page": "/offers/create/bundle_builder",
+    "element": "button:has-text('Add category')",
+    "annotate": "yes",
+    "imgPath": "/images/bundle-builder-categories/step-2.png"
+  },
+  {
+    "file": "bundle-builder/bundle-builder-categories.mdx",
+    "description": "Product selection for category",
+    "page": "/offers/create/bundle_builder",
+    "element": "button:has-text('Add products')",
+    "annotate": "yes",
+    "imgPath": "/images/bundle-builder-categories/step-3.png"
+  },
+  {
+    "file": "bundle-builder/bundle-builder-categories.mdx",
+    "description": "Selection rule dropdown",
+    "page": "/offers/create/bundle_builder",
+    "element": ".Polaris-Select",
+    "annotate": "yes",
+    "imgPath": "/images/bundle-builder-categories/step-4.png"
+  },
+  {
+    "file": "bundle-builder/bundle-builder-categories.mdx",
+    "description": "Category list with drag handles",
+    "page": "/offers/create/bundle_builder",
+    "element": null,
+    "annotate": "no",
+    "imgPath": "/images/bundle-builder-categories/step-5.png"
+  },
+  {
+    "file": "bundle-builder/bundle-builder-categories.mdx",
+    "description": "Save button",
+    "page": "/offers/create/bundle_builder",
+    "element": "button:has-text('Save')",
+    "annotate": "yes",
+    "imgPath": "/images/bundle-builder-categories/step-6.png"
+  },
+  {
+    "file": "bundle-builder/bundle-builder-tiers.mdx",
+    "description": "Discount Settings section",
+    "page": "/offers/create/bundle_builder",
+    "element": null,
+    "annotate": "no",
+    "imgPath": "/images/bundle-builder-tiers/step-1.png"
+  },
+  {
+    "file": "bundle-builder/bundle-builder-tiers.mdx",
+    "description": "Add tier button and tier configuration",
+    "page": "/offers/create/bundle_builder",
+    "element": "button:has-text('Add tier')",
+    "annotate": "yes",
+    "imgPath": "/images/bundle-builder-tiers/step-2.png"
+  },
+  {
+    "file": "bundle-builder/bundle-builder-tiers.mdx",
+    "description": "Multiple tiers configured",
+    "page": "/offers/create/bundle_builder",
+    "element": null,
+    "annotate": "no",
+    "imgPath": "/images/bundle-builder-tiers/step-3.png"
+  },
+  {
+    "file": "bundle-builder/bundle-builder-tiers.mdx",
+    "description": "Save button",
+    "page": "/offers/create/bundle_builder",
+    "element": "button:has-text('Save')",
+    "annotate": "yes",
+    "imgPath": "/images/bundle-builder-tiers/step-4.png"
+  },
+  {
+    "file": "bundle-builder/create-bundle-builder.mdx",
+    "description": "Bundle Builder option on offer type page",
+    "page": "/offers/type",
+    "element": null,
+    "annotate": "yes",
+    "imgPath": "/images/create-bundle-builder/step-1.png"
+  },
+  {
+    "file": "bundle-builder/create-bundle-builder.mdx",
+    "description": "Offer information with banner upload",
+    "page": "/offers/create/bundle_builder",
+    "element": null,
+    "annotate": "no",
+    "imgPath": "/images/create-bundle-builder/step-2.png"
+  },
+  {
+    "file": "bundle-builder/create-bundle-builder.mdx",
+    "description": "Bundle categories/steps configuration",
+    "page": "/offers/create/bundle_builder",
+    "element": null,
+    "annotate": "no",
+    "imgPath": "/images/create-bundle-builder/step-3.png"
+  },
+  {
+    "file": "bundle-builder/create-bundle-builder.mdx",
+    "description": "Category rule configuration",
+    "page": "/offers/create/bundle_builder",
+    "element": null,
+    "annotate": "yes",
+    "imgPath": "/images/create-bundle-builder/step-4.png"
+  },
+  {
+    "file": "bundle-builder/create-bundle-builder.mdx",
+    "description": "Discount tiers for bundle builder",
+    "page": "/offers/create/bundle_builder",
+    "element": null,
+    "annotate": "no",
+    "imgPath": "/images/create-bundle-builder/step-5.png"
+  },
+  {
+    "file": "bundle-builder/create-bundle-builder.mdx",
+    "description": "Summary block configuration",
+    "page": "/offers/create/bundle_builder",
+    "element": null,
+    "annotate": "no",
+    "imgPath": "/images/create-bundle-builder/step-6.png"
+  },
+  {
+    "file": "bundle-builder/create-bundle-builder.mdx",
+    "description": "Trigger conditions",
+    "page": "/offers/create/bundle_builder",
+    "element": null,
+    "annotate": "no",
+    "imgPath": "/images/create-bundle-builder/step-7.png"
+  },
+  {
+    "file": "bundle-builder/create-bundle-builder.mdx",
+    "description": "Save button",
+    "page": "/offers/create/bundle_builder",
+    "element": "button:has-text('Save')",
+    "annotate": "yes",
+    "imgPath": "/images/create-bundle-builder/step-8.png"
+  },
+  {
+    "file": "free-gift/free-gift-buy-x-get-y.mdx",
+    "description": "Free gift in sidebar",
+    "page": "/",
+    "element": "nav a:has-text('Free gift')",
+    "annotate": "yes",
+    "imgPath": "/images/free-gift-buy-x-get-y/step-1.png"
+  },
+  {
+    "file": "free-gift/free-gift-buy-x-get-y.mdx",
+    "description": "Buy X Get Y campaign type card",
+    "page": "/free-gift",
+    "element": null,
+    "annotate": "yes",
+    "imgPath": "/images/free-gift-buy-x-get-y/step-2.png"
+  },
+  {
+    "file": "free-gift/free-gift-buy-x-get-y.mdx",
+    "description": "Trigger product selection",
+    "page": "/free-gift",
+    "element": null,
+    "annotate": "yes",
+    "imgPath": "/images/free-gift-buy-x-get-y/step-3.png"
+  },
+  {
+    "file": "free-gift/free-gift-buy-x-get-y.mdx",
+    "description": "Gift product selection",
+    "page": "/free-gift",
+    "element": null,
+    "annotate": "yes",
+    "imgPath": "/images/free-gift-buy-x-get-y/step-4.png"
+  },
+  {
+    "file": "free-gift/free-gift-buy-x-get-y.mdx",
+    "description": "Campaign conditions",
+    "page": "/free-gift",
+    "element": null,
+    "annotate": "no",
+    "imgPath": "/images/free-gift-buy-x-get-y/step-5.png"
+  },
+  {
+    "file": "free-gift/free-gift-buy-x-get-y.mdx",
+    "description": "Save button",
+    "page": "/free-gift",
+    "element": "button:has-text('Save')",
+    "annotate": "yes",
+    "imgPath": "/images/free-gift-buy-x-get-y/step-6.png"
+  },
+  {
+    "file": "free-gift/free-gift-cart-value.mdx",
+    "description": "Free gift menu item",
+    "page": "/",
+    "element": "nav a:has-text('Free gift')",
+    "annotate": "yes",
+    "imgPath": "/images/free-gift-cart-value/step-1.png"
+  },
+  {
+    "file": "free-gift/free-gift-cart-value.mdx",
+    "description": "Gift With Cart Value card",
+    "page": "/free-gift",
+    "element": null,
+    "annotate": "yes",
+    "imgPath": "/images/free-gift-cart-value/step-2.png"
+  },
+  {
+    "file": "free-gift/free-gift-cart-value.mdx",
+    "description": "Cart value threshold input",
+    "page": "/free-gift",
+    "element": ".Polaris-TextField",
+    "annotate": "yes",
+    "imgPath": "/images/free-gift-cart-value/step-3.png"
+  },
+  {
+    "file": "free-gift/free-gift-cart-value.mdx",
+    "description": "Gift selection",
+    "page": "/free-gift",
+    "element": null,
+    "annotate": "yes",
+    "imgPath": "/images/free-gift-cart-value/step-4.png"
+  },
+  {
+    "file": "free-gift/free-gift-cart-value.mdx",
+    "description": "Save button",
+    "page": "/free-gift",
+    "element": "button:has-text('Save')",
+    "annotate": "yes",
+    "imgPath": "/images/free-gift-cart-value/step-5.png"
+  },
+  {
+    "file": "free-gift/free-gift-collection.mdx",
+    "description": "Gift With Collection Value card",
+    "page": "/free-gift",
+    "element": null,
+    "annotate": "yes",
+    "imgPath": "/images/free-gift-collection/step-1.png"
+  },
+  {
+    "file": "free-gift/free-gift-collection.mdx",
+    "description": "Collection selector",
+    "page": "/free-gift",
+    "element": null,
+    "annotate": "yes",
+    "imgPath": "/images/free-gift-collection/step-2.png"
+  },
+  {
+    "file": "free-gift/free-gift-collection.mdx",
+    "description": "Spending threshold field",
+    "page": "/free-gift",
+    "element": ".Polaris-TextField",
+    "annotate": "yes",
+    "imgPath": "/images/free-gift-collection/step-3.png"
+  },
+  {
+    "file": "free-gift/free-gift-collection.mdx",
+    "description": "Gift selection",
+    "page": "/free-gift",
+    "element": null,
+    "annotate": "yes",
+    "imgPath": "/images/free-gift-collection/step-4.png"
+  },
+  {
+    "file": "free-gift/free-gift-collection.mdx",
+    "description": "Save button",
+    "page": "/free-gift",
+    "element": "button:has-text('Save')",
+    "annotate": "yes",
+    "imgPath": "/images/free-gift-collection/step-5.png"
+  },
+  {
+    "file": "free-gift/free-gift-milestones.mdx",
+    "description": "Free gift menu",
+    "page": "/",
+    "element": "nav a:has-text('Free gift')",
+    "annotate": "yes",
+    "imgPath": "/images/free-gift-milestones/step-1.png"
+  },
+  {
+    "file": "free-gift/free-gift-milestones.mdx",
+    "description": "Milestone Rewards card",
+    "page": "/free-gift",
+    "element": null,
+    "annotate": "yes",
+    "imgPath": "/images/free-gift-milestones/step-2.png"
+  },
+  {
+    "file": "free-gift/free-gift-milestones.mdx",
+    "description": "Milestone configuration with multiple levels",
+    "page": "/free-gift",
+    "element": null,
+    "annotate": "no",
+    "imgPath": "/images/free-gift-milestones/step-3.png"
+  },
+  {
+    "file": "free-gift/free-gift-milestones.mdx",
+    "description": "Progress bar customization",
+    "page": "/free-gift",
+    "element": null,
+    "annotate": "no",
+    "imgPath": "/images/free-gift-milestones/step-4.png"
+  },
+  {
+    "file": "free-gift/free-gift-milestones.mdx",
+    "description": "Save button",
+    "page": "/free-gift",
+    "element": "button:has-text('Save')",
+    "annotate": "yes",
+    "imgPath": "/images/free-gift-milestones/step-5.png"
+  },
+  {
+    "file": "free-gift/free-gift-quantity.mdx",
+    "description": "Gift With Quantity Purchase card",
+    "page": "/free-gift",
+    "element": null,
+    "annotate": "yes",
+    "imgPath": "/images/free-gift-quantity/step-1.png"
+  },
+  {
+    "file": "free-gift/free-gift-quantity.mdx",
+    "description": "Quantity threshold field",
+    "page": "/free-gift",
+    "element": ".Polaris-TextField",
+    "annotate": "yes",
+    "imgPath": "/images/free-gift-quantity/step-2.png"
+  },
+  {
+    "file": "free-gift/free-gift-quantity.mdx",
+    "description": "Reward configuration",
+    "page": "/free-gift",
+    "element": null,
+    "annotate": "no",
+    "imgPath": "/images/free-gift-quantity/step-3.png"
+  },
+  {
+    "file": "free-gift/free-gift-quantity.mdx",
+    "description": "Save button",
+    "page": "/free-gift",
+    "element": "button:has-text('Save')",
+    "annotate": "yes",
+    "imgPath": "/images/free-gift-quantity/step-4.png"
+  },
+  {
+    "file": "frequently-bought-together/create-fbt.mdx",
+    "description": "FBT option on offer type page",
+    "page": "/offers/type",
+    "element": null,
+    "annotate": "yes",
+    "imgPath": "/images/create-fbt/step-1.png"
+  },
+  {
+    "file": "frequently-bought-together/create-fbt.mdx",
+    "description": "Campaign name field",
+    "page": "/offers/create/fbt",
+    "element": ".Polaris-TextField",
+    "annotate": "yes",
+    "imgPath": "/images/create-fbt/step-2.png"
+  },
+  {
+    "file": "frequently-bought-together/create-fbt.mdx",
+    "description": "Product selection method options",
+    "page": "/offers/create/fbt",
+    "element": null,
+    "annotate": "no",
+    "imgPath": "/images/create-fbt/step-3.png"
+  },
+  {
+    "file": "frequently-bought-together/create-fbt.mdx",
+    "description": "Trigger product selector",
+    "page": "/offers/create/fbt",
+    "element": null,
+    "annotate": "yes",
+    "imgPath": "/images/create-fbt/step-4.png"
+  },
+  {
+    "file": "frequently-bought-together/create-fbt.mdx",
+    "description": "Discount settings for FBT",
+    "page": "/offers/create/fbt",
+    "element": ".Polaris-Select",
+    "annotate": "yes",
+    "imgPath": "/images/create-fbt/step-5.png"
+  },
+  {
+    "file": "frequently-bought-together/create-fbt.mdx",
+    "description": "Trigger conditions page selection",
+    "page": "/offers/create/fbt",
+    "element": null,
+    "annotate": "no",
+    "imgPath": "/images/create-fbt/step-6.png"
+  },
+  {
+    "file": "frequently-bought-together/create-fbt.mdx",
+    "description": "Advanced settings section",
+    "page": "/offers/create/fbt",
+    "element": null,
+    "annotate": "no",
+    "imgPath": "/images/create-fbt/step-7.png"
+  },
+  {
+    "file": "frequently-bought-together/create-fbt.mdx",
+    "description": "Save button",
+    "page": "/offers/create/fbt",
+    "element": "button:has-text('Save')",
+    "annotate": "yes",
+    "imgPath": "/images/create-fbt/step-8.png"
+  },
+  {
+    "file": "frequently-bought-together/fbt-ai-recommendation.mdx",
+    "description": "AI Recommendation option selected",
+    "page": "/offers/create/fbt",
+    "element": null,
+    "annotate": "yes",
+    "imgPath": "/images/fbt-ai-recommendation/step-1.png"
+  },
+  {
+    "file": "frequently-bought-together/fbt-ai-recommendation.mdx",
+    "description": "Recommendation limit setting",
+    "page": "/offers/create/fbt",
+    "element": ".Polaris-TextField",
+    "annotate": "yes",
+    "imgPath": "/images/fbt-ai-recommendation/step-2.png"
+  },
+  {
+    "file": "frequently-bought-together/fbt-ai-recommendation.mdx",
+    "description": "Trigger product selection",
+    "page": "/offers/create/fbt",
+    "element": null,
+    "annotate": "yes",
+    "imgPath": "/images/fbt-ai-recommendation/step-3.png"
+  },
+  {
+    "file": "frequently-bought-together/fbt-ai-recommendation.mdx",
+    "description": "Save button",
+    "page": "/offers/create/fbt",
+    "element": "button:has-text('Save')",
+    "annotate": "yes",
+    "imgPath": "/images/fbt-ai-recommendation/step-4.png"
+  },
+  {
+    "file": "frequently-bought-together/fbt-discount-settings.mdx",
+    "description": "Discount Settings section",
+    "page": "/offers/create/fbt",
+    "element": null,
+    "annotate": "no",
+    "imgPath": "/images/fbt-discount-settings/step-1.png"
+  },
+  {
+    "file": "frequently-bought-together/fbt-discount-settings.mdx",
+    "description": "Discount type dropdown",
+    "page": "/offers/create/fbt",
+    "element": ".Polaris-Select",
+    "annotate": "yes",
+    "imgPath": "/images/fbt-discount-settings/step-2.png"
+  },
+  {
+    "file": "frequently-bought-together/fbt-discount-settings.mdx",
+    "description": "Discount value input",
+    "page": "/offers/create/fbt",
+    "element": ".Polaris-TextField",
+    "annotate": "yes",
+    "imgPath": "/images/fbt-discount-settings/step-3.png"
+  },
+  {
+    "file": "frequently-bought-together/fbt-discount-settings.mdx",
+    "description": "Save button",
+    "page": "/offers/create/fbt",
+    "element": "button:has-text('Save')",
+    "annotate": "yes",
+    "imgPath": "/images/fbt-discount-settings/step-4.png"
+  },
+  {
+    "file": "getting-started/dashboard-overview.mdx",
+    "description": "Dashboard homepage showing greeting and quick start",
+    "page": "/",
+    "element": null,
+    "annotate": "no",
+    "imgPath": "/images/dashboard-overview/step-1.png"
+  },
+  {
+    "file": "getting-started/dashboard-overview.mdx",
+    "description": "App block status banner",
+    "page": "/",
+    "element": ".Polaris-Banner",
+    "annotate": "yes",
+    "imgPath": "/images/dashboard-overview/step-2.png"
+  },
+  {
+    "file": "getting-started/dashboard-overview.mdx",
+    "description": "Quick start guide section",
+    "page": "/",
+    "element": null,
+    "annotate": "no",
+    "imgPath": "/images/dashboard-overview/step-3.png"
+  },
+  {
+    "file": "getting-started/dashboard-overview.mdx",
+    "description": "Analytics summary on dashboard",
+    "page": "/",
+    "element": null,
+    "annotate": "no",
+    "imgPath": "/images/dashboard-overview/step-4.png"
+  },
+  {
+    "file": "getting-started/dashboard-overview.mdx",
+    "description": "Help center and support links",
+    "page": "/",
+    "element": null,
+    "annotate": "no",
+    "imgPath": "/images/dashboard-overview/step-5.png"
+  },
+  {
+    "file": "getting-started/quick-start.mdx",
+    "description": "Click Offers in sidebar",
+    "page": "/",
+    "element": "nav a:has-text('Offers')",
+    "annotate": "yes",
+    "imgPath": "/images/quick-start/step-1.png"
+  },
+  {
+    "file": "getting-started/quick-start.mdx",
+    "description": "Create offer button",
+    "page": "/offers",
+    "element": "button:has-text('Create offer')",
+    "annotate": "yes",
+    "imgPath": "/images/quick-start/step-2.png"
+  },
+  {
+    "file": "getting-started/quick-start.mdx",
+    "description": "Offer type selection page",
+    "page": "/offers/type",
+    "element": null,
+    "annotate": "no",
+    "imgPath": "/images/quick-start/step-3.png"
+  },
+  {
+    "file": "getting-started/quick-start.mdx",
+    "description": "Basic offer configuration form",
+    "page": "/offers/create/volume_discount",
+    "element": null,
+    "annotate": "no",
+    "imgPath": "/images/quick-start/step-4.png"
+  },
+  {
+    "file": "getting-started/quick-start.mdx",
+    "description": "Volume discount tiers configuration",
+    "page": "/offers/create/volume_discount",
+    "element": ".Polaris-Card",
+    "annotate": "yes",
+    "imgPath": "/images/quick-start/step-5.png"
+  },
+  {
+    "file": "getting-started/quick-start.mdx",
+    "description": "Click Save button",
+    "page": "/offers/create/volume_discount",
+    "element": "button:has-text('Save')",
+    "annotate": "yes",
+    "imgPath": "/images/quick-start/step-6.png"
+  },
+  {
+    "file": "getting-started/quick-start.mdx",
+    "description": "Volume discount widget on storefront",
+    "page": null,
+    "element": null,
+    "annotate": "no",
+    "imgPath": "/images/quick-start/step-7.png"
+  },
+  {
+    "file": "mix-and-match-bundle/create-mix-match.mdx",
+    "description": "Mix & Match option on offer type page",
+    "page": "/offers/type",
+    "element": null,
+    "annotate": "yes",
+    "imgPath": "/images/create-mix-match/step-1.png"
+  },
+  {
+    "file": "mix-and-match-bundle/create-mix-match.mdx",
+    "description": "Offer information section",
+    "page": "/offers/create/mix_match_bundle",
+    "element": ".Polaris-TextField",
+    "annotate": "yes",
+    "imgPath": "/images/create-mix-match/step-2.png"
+  },
+  {
+    "file": "mix-and-match-bundle/create-mix-match.mdx",
+    "description": "Bundle options configuration",
+    "page": "/offers/create/mix_match_bundle",
+    "element": null,
+    "annotate": "no",
+    "imgPath": "/images/create-mix-match/step-3.png"
+  },
+  {
+    "file": "mix-and-match-bundle/create-mix-match.mdx",
+    "description": "Product picker modal",
+    "page": "/offers/create/mix_match_bundle",
+    "element": "button:has-text('Add products')",
+    "annotate": "yes",
+    "imgPath": "/images/create-mix-match/step-4.png"
+  },
+  {
+    "file": "mix-and-match-bundle/create-mix-match.mdx",
+    "description": "Discount settings",
+    "page": "/offers/create/mix_match_bundle",
+    "element": ".Polaris-Select",
+    "annotate": "yes",
+    "imgPath": "/images/create-mix-match/step-5.png"
+  },
+  {
+    "file": "mix-and-match-bundle/create-mix-match.mdx",
+    "description": "Widget content settings",
+    "page": "/offers/create/mix_match_bundle",
+    "element": null,
+    "annotate": "no",
+    "imgPath": "/images/create-mix-match/step-6.png"
+  },
+  {
+    "file": "mix-and-match-bundle/create-mix-match.mdx",
+    "description": "Save button",
+    "page": "/offers/create/mix_match_bundle",
+    "element": "button:has-text('Save')",
+    "annotate": "yes",
+    "imgPath": "/images/create-mix-match/step-7.png"
+  },
+  {
+    "file": "mix-and-match-bundle/mix-match-options.mdx",
+    "description": "Min/max quantity fields",
+    "page": "/offers/create/mix_match_bundle",
+    "element": ".Polaris-TextField",
+    "annotate": "yes",
+    "imgPath": "/images/mix-match-options/step-1.png"
+  },
+  {
+    "file": "mix-and-match-bundle/mix-match-options.mdx",
+    "description": "Variant selection options",
+    "page": "/offers/create/mix_match_bundle",
+    "element": null,
+    "annotate": "no",
+    "imgPath": "/images/mix-match-options/step-2.png"
+  },
+  {
+    "file": "mix-and-match-bundle/mix-match-options.mdx",
+    "description": "Bundle requirement rules",
+    "page": "/offers/create/mix_match_bundle",
+    "element": null,
+    "annotate": "no",
+    "imgPath": "/images/mix-match-options/step-3.png"
+  },
+  {
+    "file": "mix-and-match-bundle/mix-match-options.mdx",
+    "description": "Save button",
+    "page": "/offers/create/mix_match_bundle",
+    "element": "button:has-text('Save')",
+    "annotate": "yes",
+    "imgPath": "/images/mix-match-options/step-4.png"
+  },
+  {
+    "file": "offers/create-offer.mdx",
+    "description": "Click Offers in sidebar",
+    "page": "/",
+    "element": "nav a:has-text('Offers')",
+    "annotate": "yes",
+    "imgPath": "/images/create-offer/step-1.png"
+  },
+  {
+    "file": "offers/create-offer.mdx",
+    "description": "Create offer button",
+    "page": "/offers",
+    "element": "button:has-text('Create offer')",
+    "annotate": "yes",
+    "imgPath": "/images/create-offer/step-2.png"
+  },
+  {
+    "file": "offers/create-offer.mdx",
+    "description": "Offer type selection page showing all 5 types",
+    "page": "/offers/type",
+    "element": null,
+    "annotate": "no",
+    "imgPath": "/images/create-offer/step-3.png"
+  },
+  {
+    "file": "offers/create-offer.mdx",
+    "description": "Click on Volume Discount card",
+    "page": "/offers/type",
+    "element": ".Polaris-Card",
+    "annotate": "yes",
+    "imgPath": "/images/create-offer/step-4.png"
+  },
+  {
+    "file": "offers/create-offer.mdx",
+    "description": "Offer creation form",
+    "page": "/offers/create/volume_discount",
+    "element": null,
+    "annotate": "no",
+    "imgPath": "/images/create-offer/step-5.png"
+  },
+  {
+    "file": "offers/list-offers.mdx",
+    "description": "Offers list page",
+    "page": "/offers",
+    "element": null,
+    "annotate": "no",
+    "imgPath": "/images/list-offers/step-1.png"
+  },
+  {
+    "file": "offers/list-offers.mdx",
+    "description": "Offer list with details columns",
+    "page": "/offers",
+    "element": ".Polaris-IndexTable",
+    "annotate": "no",
+    "imgPath": "/images/list-offers/step-2.png"
+  },
+  {
+    "file": "offers/list-offers.mdx",
+    "description": "Click on an offer to edit",
+    "page": "/offers",
+    "element": ".Polaris-IndexTable__TableRow",
+    "annotate": "yes",
+    "imgPath": "/images/list-offers/step-3.png"
+  },
+  {
+    "file": "offers/list-offers.mdx",
+    "description": "Bulk action bar with selected offers",
+    "page": "/offers",
+    "element": ".Polaris-IndexTable__BulkActionsWrapper",
+    "annotate": "yes",
+    "imgPath": "/images/list-offers/step-4.png"
+  },
+  {
+    "file": "offers/list-offers.mdx",
+    "description": "Search and filter controls",
+    "page": "/offers",
+    "element": ".Polaris-IndexFilters",
+    "annotate": "yes",
+    "imgPath": "/images/list-offers/step-5.png"
+  },
+  {
+    "file": "product-fixed-bundle/create-fixed-bundle.mdx",
+    "description": "Product Fixed Bundle option",
+    "page": "/offers/type",
+    "element": null,
+    "annotate": "yes",
+    "imgPath": "/images/create-fixed-bundle/step-1.png"
+  },
+  {
+    "file": "product-fixed-bundle/create-fixed-bundle.mdx",
+    "description": "Offer information section",
+    "page": "/offers/create/product_fixed_bundle",
+    "element": ".Polaris-TextField",
+    "annotate": "yes",
+    "imgPath": "/images/create-fixed-bundle/step-2.png"
+  },
+  {
+    "file": "product-fixed-bundle/create-fixed-bundle.mdx",
+    "description": "Add products to fixed bundle",
+    "page": "/offers/create/product_fixed_bundle",
+    "element": "button:has-text('Add products')",
+    "annotate": "yes",
+    "imgPath": "/images/create-fixed-bundle/step-3.png"
+  },
+  {
+    "file": "product-fixed-bundle/create-fixed-bundle.mdx",
+    "description": "Child product configuration",
+    "page": "/offers/create/product_fixed_bundle",
+    "element": null,
+    "annotate": "no",
+    "imgPath": "/images/create-fixed-bundle/step-4.png"
+  },
+  {
+    "file": "product-fixed-bundle/create-fixed-bundle.mdx",
+    "description": "Bundle discount settings",
+    "page": "/offers/create/product_fixed_bundle",
+    "element": ".Polaris-Select",
+    "annotate": "yes",
+    "imgPath": "/images/create-fixed-bundle/step-5.png"
+  },
+  {
+    "file": "product-fixed-bundle/create-fixed-bundle.mdx",
+    "description": "Show products toggle",
+    "page": "/offers/create/product_fixed_bundle",
+    "element": "[role='switch']",
+    "annotate": "yes",
+    "imgPath": "/images/create-fixed-bundle/step-6.png"
+  },
+  {
+    "file": "product-fixed-bundle/create-fixed-bundle.mdx",
+    "description": "Applicable products section",
+    "page": "/offers/create/product_fixed_bundle",
+    "element": null,
+    "annotate": "no",
+    "imgPath": "/images/create-fixed-bundle/step-7.png"
+  },
+  {
+    "file": "product-fixed-bundle/create-fixed-bundle.mdx",
+    "description": "Save button",
+    "page": "/offers/create/product_fixed_bundle",
+    "element": "button:has-text('Save')",
+    "annotate": "yes",
+    "imgPath": "/images/create-fixed-bundle/step-8.png"
+  },
+  {
+    "file": "settings/custom-selectors.mdx",
+    "description": "Dev zone page",
+    "page": "/dev_zone",
+    "element": null,
+    "annotate": "no",
+    "imgPath": "/images/custom-selectors/step-1.png"
+  },
+  {
+    "file": "settings/custom-selectors.mdx",
+    "description": "Custom selectors section",
+    "page": "/dev_zone",
+    "element": null,
+    "annotate": "no",
+    "imgPath": "/images/custom-selectors/step-2.png"
+  },
+  {
+    "file": "settings/custom-selectors.mdx",
+    "description": "CSS selector input field",
+    "page": "/dev_zone",
+    "element": ".Polaris-TextField",
+    "annotate": "yes",
+    "imgPath": "/images/custom-selectors/step-3.png"
+  },
+  {
+    "file": "settings/custom-selectors.mdx",
+    "description": "Widget displayed at custom selector position on storefront",
+    "page": null,
+    "element": null,
+    "annotate": "no",
+    "imgPath": "/images/custom-selectors/step-4.png"
+  },
+  {
+    "file": "settings/custom-selectors.mdx",
+    "description": "Save button",
+    "page": "/dev_zone",
+    "element": "button:has-text('Save')",
+    "annotate": "yes",
+    "imgPath": "/images/custom-selectors/step-5.png"
+  },
+  {
+    "file": "settings/dev-zone-settings.mdx",
+    "description": "Dev zone menu item",
+    "page": "/",
+    "element": "nav a:has-text('Dev zone')",
+    "annotate": "yes",
+    "imgPath": "/images/dev-zone-settings/step-1.png"
+  },
+  {
+    "file": "settings/dev-zone-settings.mdx",
+    "description": "Password input for dev zone",
+    "page": "/dev_zone",
+    "element": ".Polaris-TextField",
+    "annotate": "yes",
+    "imgPath": "/images/dev-zone-settings/step-2.png"
+  },
+  {
+    "file": "settings/dev-zone-settings.mdx",
+    "description": "Shop information section",
+    "page": "/dev_zone",
+    "element": null,
+    "annotate": "no",
+    "imgPath": "/images/dev-zone-settings/step-3.png"
+  },
+  {
+    "file": "settings/dev-zone-settings.mdx",
+    "description": "Auto-fit theme testing",
+    "page": "/dev_zone",
+    "element": null,
+    "annotate": "no",
+    "imgPath": "/images/dev-zone-settings/step-4.png"
+  },
+  {
+    "file": "settings/dev-zone-settings.mdx",
+    "description": "Custom selectors section",
+    "page": "/dev_zone",
+    "element": null,
+    "annotate": "no",
+    "imgPath": "/images/dev-zone-settings/step-5.png"
+  },
+  {
+    "file": "settings/dev-zone-settings.mdx",
+    "description": "Widget display settings",
+    "page": "/dev_zone",
+    "element": null,
+    "annotate": "no",
+    "imgPath": "/images/dev-zone-settings/step-6.png"
+  },
+  {
+    "file": "settings/dev-zone-settings.mdx",
+    "description": "Save button",
+    "page": "/dev_zone",
+    "element": "button:has-text('Save')",
+    "annotate": "yes",
+    "imgPath": "/images/dev-zone-settings/step-7.png"
+  },
+  {
+    "file": "volume-discount/create-volume-discount.mdx",
+    "description": "Volume Discount option on offer type page",
+    "page": "/offers/type",
+    "element": null,
+    "annotate": "yes",
+    "imgPath": "/images/create-volume-discount/step-1.png"
+  },
+  {
+    "file": "volume-discount/create-volume-discount.mdx",
+    "description": "Campaign name input field",
+    "page": "/offers/create/volume_discount",
+    "element": ".Polaris-TextField",
+    "annotate": "yes",
+    "imgPath": "/images/create-volume-discount/step-2.png"
+  },
+  {
+    "file": "volume-discount/create-volume-discount.mdx",
+    "description": "Volume trigger product selection",
+    "page": "/offers/create/volume_discount",
+    "element": null,
+    "annotate": "yes",
+    "imgPath": "/images/create-volume-discount/step-3.png"
+  },
+  {
+    "file": "volume-discount/create-volume-discount.mdx",
+    "description": "Discount tiers configuration with multiple tiers",
+    "page": "/offers/create/volume_discount",
+    "element": null,
+    "annotate": "no",
+    "imgPath": "/images/create-volume-discount/step-4.png"
+  },
+  {
+    "file": "volume-discount/create-volume-discount.mdx",
+    "description": "Pricing option selector",
+    "page": "/offers/create/volume_discount",
+    "element": ".Polaris-Select",
+    "annotate": "yes",
+    "imgPath": "/images/create-volume-discount/step-5.png"
+  },
+  {
+    "file": "volume-discount/create-volume-discount.mdx",
+    "description": "Volume widget content settings",
+    "page": "/offers/create/volume_discount",
+    "element": null,
+    "annotate": "no",
+    "imgPath": "/images/create-volume-discount/step-6.png"
+  },
+  {
+    "file": "volume-discount/create-volume-discount.mdx",
+    "description": "Usage limit settings",
+    "page": "/offers/create/volume_discount",
+    "element": null,
+    "annotate": "no",
+    "imgPath": "/images/create-volume-discount/step-7.png"
+  },
+  {
+    "file": "volume-discount/create-volume-discount.mdx",
+    "description": "Schedule date picker",
+    "page": "/offers/create/volume_discount",
+    "element": null,
+    "annotate": "no",
+    "imgPath": "/images/create-volume-discount/step-8.png"
+  },
+  {
+    "file": "volume-discount/create-volume-discount.mdx",
+    "description": "Save button",
+    "page": "/offers/create/volume_discount",
+    "element": "button:has-text('Save')",
+    "annotate": "yes",
+    "imgPath": "/images/create-volume-discount/step-9.png"
+  },
+  {
+    "file": "volume-discount/volume-discount-ai.mdx",
+    "description": "AI Suggestions button",
+    "page": "/offers/create/volume_discount",
+    "element": "button:has-text('AI')",
+    "annotate": "yes",
+    "imgPath": "/images/volume-discount-ai/step-1.png"
+  },
+  {
+    "file": "volume-discount/volume-discount-ai.mdx",
+    "description": "Goal selection in AI modal",
+    "page": "/offers/create/volume_discount",
+    "element": null,
+    "annotate": "no",
+    "imgPath": "/images/volume-discount-ai/step-2.png"
+  },
+  {
+    "file": "volume-discount/volume-discount-ai.mdx",
+    "description": "AI generated tier suggestions",
+    "page": "/offers/create/volume_discount",
+    "element": null,
+    "annotate": "no",
+    "imgPath": "/images/volume-discount-ai/step-3.png"
+  },
+  {
+    "file": "volume-discount/volume-discount-ai.mdx",
+    "description": "Apply button in AI modal",
+    "page": "/offers/create/volume_discount",
+    "element": "button:has-text('Apply')",
+    "annotate": "yes",
+    "imgPath": "/images/volume-discount-ai/step-4.png"
+  },
+  {
+    "file": "volume-discount/volume-discount-ai.mdx",
+    "description": "Save button",
+    "page": "/offers/create/volume_discount",
+    "element": "button:has-text('Save')",
+    "annotate": "yes",
+    "imgPath": "/images/volume-discount-ai/step-5.png"
+  },
+  {
+    "file": "volume-discount/volume-discount-cart-tip.mdx",
+    "description": "Cart Tip section",
+    "page": "/offers/create/volume_discount",
+    "element": null,
+    "annotate": "no",
+    "imgPath": "/images/volume-discount-cart-tip/step-1.png"
+  },
+  {
+    "file": "volume-discount/volume-discount-cart-tip.mdx",
+    "description": "Enable cart tip toggle",
+    "page": "/offers/create/volume_discount",
+    "element": "[role='switch']",
+    "annotate": "yes",
+    "imgPath": "/images/volume-discount-cart-tip/step-2.png"
+  },
+  {
+    "file": "volume-discount/volume-discount-cart-tip.mdx",
+    "description": "Cart tip message editor",
+    "page": "/offers/create/volume_discount",
+    "element": ".Polaris-TextField",
+    "annotate": "yes",
+    "imgPath": "/images/volume-discount-cart-tip/step-3.png"
+  },
+  {
+    "file": "volume-discount/volume-discount-cart-tip.mdx",
+    "description": "Save button",
+    "page": "/offers/create/volume_discount",
+    "element": "button:has-text('Save')",
+    "annotate": "yes",
+    "imgPath": "/images/volume-discount-cart-tip/step-4.png"
+  },
+  {
+    "file": "volume-discount/volume-discount-countdown.mdx",
+    "description": "Countdown settings section",
+    "page": "/offers/create/volume_discount",
+    "element": null,
+    "annotate": "no",
+    "imgPath": "/images/volume-discount-countdown/step-1.png"
+  },
+  {
+    "file": "volume-discount/volume-discount-countdown.mdx",
+    "description": "Enable countdown toggle",
+    "page": "/offers/create/volume_discount",
+    "element": "[role='switch']",
+    "annotate": "yes",
+    "imgPath": "/images/volume-discount-countdown/step-2.png"
+  },
+  {
+    "file": "volume-discount/volume-discount-countdown.mdx",
+    "description": "Countdown configuration options",
+    "page": "/offers/create/volume_discount",
+    "element": null,
+    "annotate": "no",
+    "imgPath": "/images/volume-discount-countdown/step-3.png"
+  },
+  {
+    "file": "volume-discount/volume-discount-countdown.mdx",
+    "description": "Countdown message text field",
+    "page": "/offers/create/volume_discount",
+    "element": ".Polaris-TextField",
+    "annotate": "yes",
+    "imgPath": "/images/volume-discount-countdown/step-4.png"
+  },
+  {
+    "file": "volume-discount/volume-discount-countdown.mdx",
+    "description": "Save button",
+    "page": "/offers/create/volume_discount",
+    "element": "button:has-text('Save')",
+    "annotate": "yes",
+    "imgPath": "/images/volume-discount-countdown/step-5.png"
+  },
+  {
+    "file": "volume-discount/volume-discount-tiers.mdx",
+    "description": "Setting section with tiers table",
+    "page": "/offers/create/volume_discount",
+    "element": null,
+    "annotate": "no",
+    "imgPath": "/images/volume-discount-tiers/step-1.png"
+  },
+  {
+    "file": "volume-discount/volume-discount-tiers.mdx",
+    "description": "Tier row with quantity and discount fields",
+    "page": "/offers/create/volume_discount",
+    "element": ".Polaris-TextField",
+    "annotate": "yes",
+    "imgPath": "/images/volume-discount-tiers/step-2.png"
+  },
+  {
+    "file": "volume-discount/volume-discount-tiers.mdx",
+    "description": "Add tier button",
+    "page": "/offers/create/volume_discount",
+    "element": "button:has-text('Add tier')",
+    "annotate": "yes",
+    "imgPath": "/images/volume-discount-tiers/step-3.png"
+  },
+  {
+    "file": "volume-discount/volume-discount-tiers.mdx",
+    "description": "Delete icon on tier row",
+    "page": "/offers/create/volume_discount",
+    "element": ".Polaris-Button--destructive",
+    "annotate": "yes",
+    "imgPath": "/images/volume-discount-tiers/step-4.png"
+  },
+  {
+    "file": "volume-discount/volume-discount-tiers.mdx",
+    "description": "Default tier selection",
+    "page": "/offers/create/volume_discount",
+    "element": null,
+    "annotate": "yes",
+    "imgPath": "/images/volume-discount-tiers/step-5.png"
+  },
+  {
+    "file": "volume-discount/volume-discount-tiers.mdx",
+    "description": "Save button",
+    "page": "/offers/create/volume_discount",
+    "element": "button:has-text('Save')",
+    "annotate": "yes",
+    "imgPath": "/images/volume-discount-tiers/step-6.png"
+  },
+  {
+    "file": "widget-design/auto-fit-theme.mdx",
+    "description": "Widget display page",
+    "page": "/design",
+    "element": null,
+    "annotate": "no",
+    "imgPath": "/images/auto-fit-theme/step-1.png"
+  },
+  {
+    "file": "widget-design/auto-fit-theme.mdx",
+    "description": "Auto-fit theme button",
+    "page": "/design/vlt",
+    "element": "button:has-text('Auto-fit')",
+    "annotate": "yes",
+    "imgPath": "/images/auto-fit-theme/step-2.png"
+  },
+  {
+    "file": "widget-design/auto-fit-theme.mdx",
+    "description": "Updated color settings after auto-fit",
+    "page": "/design/vlt",
+    "element": null,
+    "annotate": "no",
+    "imgPath": "/images/auto-fit-theme/step-3.png"
+  },
+  {
+    "file": "widget-design/auto-fit-theme.mdx",
+    "description": "Save button",
+    "page": "/design/vlt",
+    "element": "button:has-text('Save')",
+    "annotate": "yes",
+    "imgPath": "/images/auto-fit-theme/step-4.png"
+  },
+  {
+    "file": "widget-design/design-bundle-builder-widget.mdx",
+    "description": "Bundle Builder option in widget display",
+    "page": "/design",
+    "element": null,
+    "annotate": "yes",
+    "imgPath": "/images/design-bundle-builder-widget/step-1.png"
+  },
+  {
+    "file": "widget-design/design-bundle-builder-widget.mdx",
+    "description": "Product list design settings",
+    "page": "/design/bb",
+    "element": null,
+    "annotate": "no",
+    "imgPath": "/images/design-bundle-builder-widget/step-2.png"
+  },
+  {
+    "file": "widget-design/design-bundle-builder-widget.mdx",
+    "description": "Content label fields",
+    "page": "/design/bb",
+    "element": ".Polaris-TextField",
+    "annotate": "yes",
+    "imgPath": "/images/design-bundle-builder-widget/step-3.png"
+  },
+  {
+    "file": "widget-design/design-bundle-builder-widget.mdx",
+    "description": "Save button",
+    "page": "/design/bb",
+    "element": "button:has-text('Save')",
+    "annotate": "yes",
+    "imgPath": "/images/design-bundle-builder-widget/step-4.png"
+  },
+  {
+    "file": "widget-design/design-child-product-list.mdx",
+    "description": "Child Products option in widget display",
+    "page": "/design",
+    "element": null,
+    "annotate": "yes",
+    "imgPath": "/images/design-child-product-list/step-1.png"
+  },
+  {
+    "file": "widget-design/design-child-product-list.mdx",
+    "description": "Child product display settings",
+    "page": "/design/cpl",
+    "element": null,
+    "annotate": "no",
+    "imgPath": "/images/design-child-product-list/step-2.png"
+  },
+  {
+    "file": "widget-design/design-child-product-list.mdx",
+    "description": "Save button",
+    "page": "/design/cpl",
+    "element": "button:has-text('Save')",
+    "annotate": "yes",
+    "imgPath": "/images/design-child-product-list/step-3.png"
+  },
+  {
+    "file": "widget-design/design-fbt-widget.mdx",
+    "description": "FBT option in widget display",
+    "page": "/design",
+    "element": null,
+    "annotate": "yes",
+    "imgPath": "/images/design-fbt-widget/step-1.png"
+  },
+  {
+    "file": "widget-design/design-fbt-widget.mdx",
+    "description": "Product card color settings",
+    "page": "/design/fbt",
+    "element": null,
+    "annotate": "no",
+    "imgPath": "/images/design-fbt-widget/step-2.png"
+  },
+  {
+    "file": "widget-design/design-fbt-widget.mdx",
+    "description": "Widget label fields",
+    "page": "/design/fbt",
+    "element": ".Polaris-TextField",
+    "annotate": "yes",
+    "imgPath": "/images/design-fbt-widget/step-3.png"
+  },
+  {
+    "file": "widget-design/design-fbt-widget.mdx",
+    "description": "Save button",
+    "page": "/design/fbt",
+    "element": "button:has-text('Save')",
+    "annotate": "yes",
+    "imgPath": "/images/design-fbt-widget/step-4.png"
+  },
+  {
+    "file": "widget-design/design-mix-match-widget.mdx",
+    "description": "Mix & Match option in widget display",
+    "page": "/design",
+    "element": null,
+    "annotate": "yes",
+    "imgPath": "/images/design-mix-match-widget/step-1.png"
+  },
+  {
+    "file": "widget-design/design-mix-match-widget.mdx",
+    "description": "Color and layout settings",
+    "page": "/design/mmb",
+    "element": null,
+    "annotate": "no",
+    "imgPath": "/images/design-mix-match-widget/step-2.png"
+  },
+  {
+    "file": "widget-design/design-mix-match-widget.mdx",
+    "description": "Content label fields",
+    "page": "/design/mmb",
+    "element": ".Polaris-TextField",
+    "annotate": "yes",
+    "imgPath": "/images/design-mix-match-widget/step-3.png"
+  },
+  {
+    "file": "widget-design/design-mix-match-widget.mdx",
+    "description": "Save button",
+    "page": "/design/mmb",
+    "element": "button:has-text('Save')",
+    "annotate": "yes",
+    "imgPath": "/images/design-mix-match-widget/step-4.png"
+  },
+  {
+    "file": "widget-design/design-volume-table.mdx",
+    "description": "Widget display page with Volume Table option",
+    "page": "/design",
+    "element": null,
+    "annotate": "yes",
+    "imgPath": "/images/design-volume-table/step-1.png"
+  },
+  {
+    "file": "widget-design/design-volume-table.mdx",
+    "description": "Color style toggle (Basic/Advanced)",
+    "page": "/design/vlt",
+    "element": null,
+    "annotate": "yes",
+    "imgPath": "/images/design-volume-table/step-2.png"
+  },
+  {
+    "file": "widget-design/design-volume-table.mdx",
+    "description": "Theme color settings with color pickers",
+    "page": "/design/vlt",
+    "element": null,
+    "annotate": "no",
+    "imgPath": "/images/design-volume-table/step-3.png"
+  },
+  {
+    "file": "widget-design/design-volume-table.mdx",
+    "description": "Content label fields",
+    "page": "/design/vlt",
+    "element": ".Polaris-TextField",
+    "annotate": "yes",
+    "imgPath": "/images/design-volume-table/step-4.png"
+  },
+  {
+    "file": "widget-design/design-volume-table.mdx",
+    "description": "Device preview tabs",
+    "page": "/design/vlt",
+    "element": null,
+    "annotate": "yes",
+    "imgPath": "/images/design-volume-table/step-5.png"
+  },
+  {
+    "file": "widget-design/design-volume-table.mdx",
+    "description": "Auto-fit theme button",
+    "page": "/design/vlt",
+    "element": "button:has-text('Auto-fit')",
+    "annotate": "yes",
+    "imgPath": "/images/design-volume-table/step-6.png"
+  },
+  {
+    "file": "widget-design/design-volume-table.mdx",
+    "description": "Save button",
+    "page": "/design/vlt",
+    "element": "button:has-text('Save')",
+    "annotate": "yes",
+    "imgPath": "/images/design-volume-table/step-7.png"
+  }
+]
